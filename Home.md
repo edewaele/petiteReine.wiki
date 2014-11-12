@@ -1,4 +1,6 @@
 # Installation
 
 * [[Basic installation]]
-* [[Setup zone filter]]
+* [[How to setup the zone filter]]
+* [[Configuration]]
+* [[Localisation and label customisation]]
