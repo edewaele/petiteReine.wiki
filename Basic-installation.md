@@ -40,8 +40,12 @@ The relation ID must be provided in _conf.php_
 
 For instance, relation 7774 represents [Paris in OpenStreetMap](http://www.openstreetmap.org/relation/7444), with the city boundary. You can find your own relation in openstreeetmap.org  with the search box, if you search for "London", you will find relation number [65606](http://www.openstreetmap.org/relation/65606).
 
+## Distance and areas projection
+
+In order to compute the distances and areas, the lon/lat coordinates are transformed into metric coordinates .
+
 ## Data import
 
-The script _import.php_ is an import batch, it queries Overpass API for a dataset containing the bicycle parkings in the area you chose. You can invoke using you web browser, by opening the URL http://_myWebsite_/import.php, or schedule using cron (or any tool of your choice).
+The script _import.php_ is an import batch, it queries Overpass API for a dataset containing the bicycle parkings in the area you chose. You can invoke it using your web browser, by opening the URL http://_myWebsite_/import.php, or schedule it using cron (or any tool of your choice).
 
-As soon as _import.php_ is complete, the is usable, and you can view the bicycle parkings.
+As soon as _import.php_ is complete, the map is usable, and you can view the bicycle parkings.
