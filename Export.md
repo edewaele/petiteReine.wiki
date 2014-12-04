@@ -16,4 +16,8 @@ In OpenStreetMap, the bicycle parks may be drawn as points or polygons. OSM ways
 Attributes : 
 * osm_id : identifier of a node or a way in OpenStreetMap (_n1147976555_ is for node number 1147976555, _w71117841_ is for way 71117841)
 * [capacity](http://wiki.openstreetmap.org/wiki/Key:capacity) :  number of spaces
-TO BE CONTINUED
+* [covered](http://wiki.openstreetmap.org/wiki/Key:covered) : whether the equipment is covered or not
+* [bicycle_parking](http://wiki.openstreetmap.org/wiki/Key:bicycle_parking) : type of bicycle parking (stands, wall loops,...)
+* [access](http://wiki.openstreetmap.org/wiki/Key:access) : legal accessibility
+* [operator](http://wiki.openstreetmap.org/wiki/Key:operator) : the company or organisation that is a charge of the parking
+* zone_id : if the zone filter is enabled in the configuration, it contains the zone identifier in the table _pv_zones_
