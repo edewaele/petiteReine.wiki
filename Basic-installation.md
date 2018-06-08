@@ -6,6 +6,8 @@ petiteReine is a lightweight application that displays bicycle parking on a smal
 
 In order to run the app, the following software packages are required : 
 * PHP 5
+  * php-pgsql
+  * php-xml
 * PostgresSQL with PostGIS extension (tested with PostgresSQL 9.3 and PostGIS 2.1, may work with older version as well)
 
 A task scheduler such as _cron_ may be useful as well, if want the data to be updated automatically.
